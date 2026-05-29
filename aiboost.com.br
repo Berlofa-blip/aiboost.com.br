@@ -1,1 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>IA para Renda Extra</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0b0f1a;
+            color: #ffffff;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e90ff, #00c896);
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .produtos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #151a2d;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+
+        .card h2 {
+            margin-bottom: 10px;
+            color: #00ffcc;
+        }
+
+        .card p {
+            font-size: 0.95em;
+            margin-bottom: 20px;
+        }
+
+        .preco {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #1e90ff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #00c896;
+        }
+
+        .beneficios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        footer {
+            background: #0a0d16;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ganhe Renda Extra com Inteligência Artificial</h1>
+    <p>Sem programação • Sem faculdade • Do zero</p>
+</header>
+
+<section>
+    <h2 style="text-align:center;">🚀 Nossos Produtos</h2>
+
+    <div class="produtos">
+        <div class="card">
+            <h2>📘 E-book IA do Zero</h2>
+            <p>Aprenda como usar IA para criar renda extra mesmo sem experiência.</p>
+            <div class="preco">R$ 19,90</div>
+            <a class="btn" href="https://go.hotmart.com/X104486529G">Comprar Agora</a>
+        </div>
+
+        <div class="card">
+            <h2>🎓 Curso Completo com IA</h2>
+            <p>Passo a passo prático para faturar com vídeos, e-books e automações.</p>
+            <div class="preco">R$ 197,00</div>
+            <a class="btn" href="#">Acessar Curso</a>
+        </div>
+
+        <div class="card">
+            <h2>🎬 Pacote de Vídeos</h2>
+            <p>Modelos prontos de vídeos com IA para redes sociais.</p>
+            <div class="preco">R$ 49,90</div>
+            <a class="btn" href="#">Comprar Vídeos</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 style="text-align:center;">💡 Por que aprender agora?</h2>
+
+    <div class="beneficios">
+        <div class="card">
+            <h2>⏱️ Rápido</h2>
+            <p>Resultados mais rápidos usando ferramentas inteligentes.</p>
+        </div>
+        <div class="card">
+            <h2>💰 Lucrativo</h2>
+            <p>Mercado em crescimento com alta demanda.</p>
+        </div>
+        <div class="card">
+            <h2>📱 Simples</h2>
+            <p>Funciona direto do celular ou computador.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 - Sua Empresa | Todos os direitos reservados
+</footer>
+
+</body>
+</html>
 
